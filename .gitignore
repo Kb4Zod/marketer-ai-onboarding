@@ -1,0 +1,17 @@
+# Private participant output
+private/
+participant-output/
+outputs/
+
+# Local/system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+

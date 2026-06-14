@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketer AI Onboarding"
+  short_description: "Create marketer AI workflow packets"
+  default_prompt: "Use $marketer-ai-onboarding to start a new marketer AI onboarding interview."
